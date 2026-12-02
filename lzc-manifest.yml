@@ -14,8 +14,8 @@ application:
       service: myduckserver
 services:
   myduckserver:
-    # upstream: apecloud/myduckserver:v0.3.0
-    image: registry.lazycat.cloud/czyt/apecloud/myduckserver:d16184bc095dc75d
+    # upstream: apecloud/myduckserver:v0.3.1
+    image: registry.lazycat.cloud/czyt/apecloud/myduckserver:0971313ce173c67a
     binds:
       - /lzcapp/var/data:/home/admin/data
     setup_script: |
